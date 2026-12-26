@@ -71,7 +71,7 @@
 | [**Evagix**](https://github.com/tarekmasryo/Evagix) · [PyPI](https://pypi.org/project/evagix/) | Local-first repository evidence validation and governance CLI with deterministic checks, traceable findings, JSON/SARIF output, and validation behavior refined across **100+ repositories** |
 | [**RAG QA Command Center**](https://github.com/tarekmasryo/rag-qa-command-center) | CI-tested RAG evaluation workspace spanning **3,824 offline QA evaluation runs** and **93,375 retrieval events**, with retrieval diagnostics, hallucination-risk analysis, trace inspection, configuration comparison, and regression analysis |
 | [**LLMOps Telemetry Command Center**](https://github.com/tarekmasryo/llmops-telemetry-command-center) | Operator-facing LLMOps workspace analyzing **9,000 offline interactions across 1,595 sessions**, with diagnostics for reliability, latency, cost, routing behavior, drift signals, and operational review |
-| [**Fraud Risk Ops Platform**](https://github.com/tarekmasryo/fraud-risk-ops-platform) | End-to-end fraud risk operations platform combining calibrated ML models, policy-driven decisions, FastAPI inference, analyst review, audit trails, background processing, and Prometheus/Grafana observability; achieved **F1 0.882 for Random Forest and 0.876 for XGBoost** |
+| [**Fraud Risk Ops Platform**](https://github.com/tarekmasryo/fraud-risk-ops-platform) | End-to-end fraud risk operations platform combining calibrated ML models, policy-driven decisions, FastAPI inference, analyst review, audit trails, background processing, and Prometheus/Grafana observability; achieved **holdout PR-AUC of 0.843 for XGBoost and 0.822 for Random Forest** |
 
 ---
 
